@@ -1,0 +1,9 @@
+# Reference (CPU/GPU) path dependencies
+torch>=2.0
+numpy>=1.23
+transformers>=4.35
+sympy>=1.11
+tokenizers>=0.15
+
+# Ascend NPU path (install separately on Ascend environment):
+#   torch_npu>=2.1 (requires matching CANN toolkit >= 8.0)
