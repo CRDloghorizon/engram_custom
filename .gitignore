@@ -1,40 +1,19 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
+# Logs
+init_log.txt
 
-# Distribution / packaging
+# Embedded SDK reference (from cannbot-skills)
+asc-devkit/
+
+# Build outputs
 build/
-dist/
-*.egg-info/
-*.egg
+*.o
+*.so
+*.a
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Python bytecode
+__pycache__/
+*.pyc
 
 # IDE
 .vscode/
 .idea/
-*.swp
-
-# Ascend CANN build artifacts
-*.o
-*.out
-*.json.bak
-op_kernel/build/
-*.log
-
-# Jupyter
-.ipynb_checkpoints/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Test / coverage
-.pytest_cache/
-.coverage
-htmlcov/

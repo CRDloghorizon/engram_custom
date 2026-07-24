@@ -1,0 +1,11 @@
+{
+  "brand": "CANNBot",
+  "version": "1.0.0",
+  "team": "ops-direct-invoke",
+  "level": "project",
+  "tool": "trae",
+  "installed_skills": [],
+  "installed_agents": [],
+  "brand_dir": "/m/engram/engram_custom/.trae",
+  "install_time": "2026-07-17T09:15:33Z"
+}
